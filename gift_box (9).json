@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PPP",
+    "PDP",
+    "PPP"
+  ],
+  "key": {
+    "P": "minecraft:paper",
+    "D": "minecraft:red_dye"
+  },
+  "result": {
+    "id": "newyear:gift_box",
+    "count": 1
+  }
+}

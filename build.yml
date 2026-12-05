@@ -1,0 +1,31 @@
+name: Збірка мода
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Встановити Java 25
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 25
+
+      - name: Встановити Gradle
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: 9.9.2
+
+      - name: Зібрати мод
+        run: gradle build --no-daemon
+
+      - name: Зберегти .jar
+        uses: actions/upload-artifact@v4
+        with:
+          name: newyear-mod
+          path: build/libs/*.jar

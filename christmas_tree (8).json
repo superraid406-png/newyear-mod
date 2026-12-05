@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "G",
+    "L",
+    "T"
+  ],
+  "key": {
+    "G": "minecraft:glowstone_dust",
+    "L": "minecraft:spruce_leaves",
+    "T": "minecraft:spruce_log"
+  },
+  "result": {
+    "id": "newyear:christmas_tree",
+    "count": 1
+  }
+}
